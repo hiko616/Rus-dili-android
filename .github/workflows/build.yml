@@ -59,3 +59,4 @@ jobs:
         with:
           name: rus-dili-apk
           path: extracted/**/app/build/outputs/apk/debug/*.apk
+          # Rebuild with updated source
